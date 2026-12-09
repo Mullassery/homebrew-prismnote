@@ -1,17 +1,17 @@
 class Prismnote < Formula
   desc "Data science notebook with 15+ programming languages and SQL execution"
   homepage "https://github.com/Mullassery/prismnote"
-  url "https://github.com/Mullassery/prismnote/releases/download/v1.11.0/prismnote-macos-arm64"
-  sha256 "9223e8992824562024fb2beae7510907941f58dd94c3074390332af6828e67dd"
+  url "https://github.com/Mullassery/prismnote/releases/download/v1.12.0/prismnote-macos-arm64"
+  sha256 "2fc2178609e92a67c1d099c0cf2a30c994dfa23763698f24f6b2c7d82cd35c84"
   license "Apache-2.0"
-  version "1.11.0"
+  version "1.12.0"
 
   livecheck do
     url :stable
     strategy :github_latest
   end
 
-  # Only a single raw Apple Silicon binary is published as of v1.11.0 — no
+  # Only a single raw Apple Silicon binary is published as of v1.12.0 — no
   # Intel (x86_64) build and no Linux build exist as release assets.
   depends_on macos: :ventura
   disable! date: "2026-10-14", because: :unsupported unless Hardware::CPU.arm?

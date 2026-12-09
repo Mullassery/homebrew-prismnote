@@ -6,7 +6,9 @@ This file records what was shipped, what is blocked/failed, and what is rejected
 - Docs aligned with the existing tap.
 
 ## Blocked / failed
-- Formula 1.11.0 lags PrismNote 1.12.3; needs a lockstep bump.
+- Formula 1.12.0 is the newest release that has a binary asset. GitHub releases
+  v1.12.5–v1.12.7 were published with no assets, so the formula cannot follow PyPI
+  1.12.7 until binaries are uploaded to a release.
 - Linux/Intel installs unavailable.
 
 ## Rejected / deferred

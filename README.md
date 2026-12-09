@@ -42,7 +42,7 @@ prismnote
 # Opens a local server at http://localhost:8000
 ```
 
-The binary takes no command-line arguments as of v1.11.0 — running
+The binary takes no command-line arguments as of v1.12.0 — running
 `prismnote` (with or without extra args) always starts the same local
 server on port 8000. There is no separate `new`/`run` subcommand and no
 `--version`/`--help` output; any flags shown in older docs describe a
@@ -52,7 +52,7 @@ CLI surface this release doesn't have.
 
 - macOS, Apple Silicon only
 
-Only one release asset is published as of v1.11.0: a raw Apple Silicon
+Only one release asset is published as of v1.12.0: a raw Apple Silicon
 (arm64) binary. There is no Intel build, no Linux build, and no Windows
 build currently available through this tap, despite what earlier
 versions of this README claimed.
@@ -60,7 +60,9 @@ versions of this README claimed.
 ## Known issues and deferred work
 
 **Blocked / failed:**
-- Formula 1.11.0 lags PrismNote 1.12.3; needs a lockstep bump.
+- Formula 1.12.0 is the newest release that has a binary asset. GitHub releases
+  v1.12.5–v1.12.7 were published with no assets, so the formula cannot follow PyPI
+  1.12.7 until binaries are uploaded to a release.
 - Linux/Intel installs unavailable.
 
 **Rejected / deferred:**
@@ -102,7 +104,7 @@ for its terms.
 
 ## Version
 
-Current formula version: **1.11.0**
+Current formula version: **1.12.0**
 
 - Install: `brew install prismnote`
 - Upgrade: `brew upgrade prismnote`
