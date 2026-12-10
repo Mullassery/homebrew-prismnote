@@ -1,7 +1,7 @@
 # Audit Report: homebrew-prismnote
 
 **Audit Date:** 2026-10-27  
-**Repository:** `/Users/georgimullassery/Desktop/Projects/homebrew-prismnote`  
+**Repository:** `https://github.com/Mullassery/homebrew-prismnote`  
 **Commit:** `ffc3a8e4fa8038e6d38033804a7e6308d3222859` (2026-10-25)  
 **Audit Type:** Read-only systems design audit  
 **Scope:** Single Homebrew formula, tap documentation, release metadata, and repository automation. Formula installation was not executed; `brew style` and Ruby syntax checks were run.

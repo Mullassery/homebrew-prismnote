@@ -1,6 +1,6 @@
 # Production Readiness Assessment: homebrew-prismnote
 
-**Repository:** /Users/georgimullassery/Desktop/Projects/homebrew-prismnote
+**Repository:** https://github.com/Mullassery/homebrew-prismnote
 **Assessment Date:** 2026-10-27T06:21:12Z
 **Assessment Type:** Read-only audit (no source code modifications)
 

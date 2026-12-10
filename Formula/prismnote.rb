@@ -1,7 +1,7 @@
 class Prismnote < Formula
   desc "Data science notebook with 15+ programming languages and SQL execution"
-  homepage "https://github.com/Mullassery/prismnote"
-  url "https://github.com/Mullassery/prismnote/releases/download/v1.12.0/prismnote-macos-arm64"
+  homepage "https://github.com/Mullassery/PrismNote"
+  url "https://github.com/Mullassery/PrismNote/releases/download/v1.12.0/prismnote-macos-arm64"
   sha256 "2fc2178609e92a67c1d099c0cf2a30c994dfa23763698f24f6b2c7d82cd35c84"
   license "Apache-2.0"
   version "1.12.0"
