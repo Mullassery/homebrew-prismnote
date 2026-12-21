@@ -1,5 +1,14 @@
 # Homebrew Tap for PrismNote
 
+<!-- badges:start -->
+[![License](https://img.shields.io/github/license/Mullassery/homebrew-prismnote)](https://github.com/Mullassery/homebrew-prismnote/blob/main/LICENSE)
+
+[![GitHub Stars](https://img.shields.io/github/stars/Mullassery/homebrew-prismnote?style=social)](https://github.com/Mullassery/homebrew-prismnote/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/Mullassery/homebrew-prismnote?style=social)](https://github.com/Mullassery/homebrew-prismnote/forks)
+[![Last Commit](https://img.shields.io/github/last-commit/Mullassery/homebrew-prismnote)](https://github.com/Mullassery/homebrew-prismnote/commits/main)
+[![Open Issues](https://img.shields.io/github/issues/Mullassery/homebrew-prismnote)](https://github.com/Mullassery/homebrew-prismnote/issues)
+<!-- badges:end -->
+
 Official Homebrew tap for [PrismNote](../prismnote), a local-first
 SQL/notebook environment with integrated AI assistance.
 
